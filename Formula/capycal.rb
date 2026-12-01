@@ -2,23 +2,23 @@
 class Capycal < Formula
   desc "Calendar sync that knows how to keep a secret"
   homepage "https://capycal.app"
-  version "0.4.8"
+  version "0.5.0"
   license "GPL-3.0-only"
 
   on_macos do
     depends_on arch: :arm64
     url "https://github.com/twiebe/capycal/releases/download/v#{version}/capycal-v#{version}-aarch64-apple-darwin.tar.gz"
-    sha256 "4a3dcd29a22f6771ff20e79cd7b0641195289d48a857fe43032b4e3c20ea9b54"
+    sha256 "423e605fe57fe381d306e6e2a4255859681ae6ecaab919a5c3f9d7f7bf2d8ae0"
   end
 
   on_linux do
     on_intel do
       url "https://github.com/twiebe/capycal/releases/download/v#{version}/capycal-v#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "807a920c1791e220992de86ff0155317cd76c981646a03fb29501b4be6ac8c84"
+      sha256 "4d4b2d5d0886c81d0c01457ffb8ba902eccb221da24230910621710a39239f16"
     end
     on_arm do
       url "https://github.com/twiebe/capycal/releases/download/v#{version}/capycal-v#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "edec1f211f1bf14c7df5e6f9e21319f0d545d9547e5acb2b0da7e78c5cbe8b58"
+      sha256 "25ae6c124cc04c7a1963cee44d43570e3e3b7e9ea5361dd494c7a2c8792fceb5"
     end
   end
 
